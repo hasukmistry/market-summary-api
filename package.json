@@ -21,7 +21,7 @@
     "express": "^4.22.3",
     "express-validation": "^3.0.8",
     "fs": "^0.0.1-security",
-    "mysql2": "^3.23.1",
+    "mysql2": "^3.25.0",
     "nodemon": "^2.0.15",
     "path": "^0.12.7",
     "pm2": "^7.1.4",
